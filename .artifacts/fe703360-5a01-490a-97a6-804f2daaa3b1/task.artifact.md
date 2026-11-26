@@ -1,0 +1,6 @@
+- `[x]` Create `OnboardingScreens.kt`
+    - `[x]` Implement `HowToPlayScreen` UI
+    - `[x]` Implement `OnboardingPreviewScreen` UI
+- `[x]` Modify `NavGraph.kt` to include onboarding flow
+- `[x]` Verify navigation and UI in emulator
+- `[ ]` Update walkthrough

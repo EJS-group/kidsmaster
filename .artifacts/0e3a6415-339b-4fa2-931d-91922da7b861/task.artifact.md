@@ -1,0 +1,7 @@
+- [x] Enable `buildConfig` in `app/build.gradle.kts`
+- [x] Implement enhanced update logic in `MainActivity.kt`
+    - [x] Add imports for `Log` and `BuildConfig`
+    - [x] Update `checkForUpdate` with version comparison and failure handling
+    - [x] Add debug logging
+- [x] Update `AppUpdateTest.kt` with a version-matching test case
+- [x] Verify build and run tests

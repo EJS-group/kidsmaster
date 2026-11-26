@@ -1,0 +1,5 @@
+- [x] Create `keystore.properties` with placeholders
+- [x] Add `keystore.properties` to `.gitignore`
+- [x] Configure `signingConfigs` in `app/build.gradle.kts`
+- [x] Set up `release` build type in `app/build.gradle.kts`
+- [x] Verify build configuration (Found keystore, failed on password as expected)
